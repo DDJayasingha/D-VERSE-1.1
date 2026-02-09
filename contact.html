@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | D-VERSE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { red: '#FF0000', black: '#0a0a0a', white: '#FFFFFF', gray: '#1a1a1a' }
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        display: ['Oswald', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+        }
+    </style>
+</head>
+
+<body class="bg-brand-black text-brand-white antialiased">
+
+    <!-- Navbar -->
+    <nav class="absolute w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-2 group">
+                    <span
+                        class="font-display font-bold text-3xl tracking-tighter text-brand-white group-hover:text-brand-red transition-colors">D-<span
+                            class="text-brand-red group-hover:text-brand-white transition-colors">VERSE</span></span>
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html"
+                        class="font-display text-lg px-3 py-2 hover:text-brand-red transition-colors">HOME</a>
+                    <a href="shop.html"
+                        class="font-display text-lg px-3 py-2 hover:text-brand-red transition-colors">SHOP</a>
+                    <a href="about.html"
+                        class="font-display text-lg px-3 py-2 hover:text-brand-red transition-colors">ABOUT</a>
+                    <a href="contact.html" class="font-display text-lg px-3 py-2 text-brand-red">CONTACT</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="min-h-screen flex">
+        <!-- Left Side: Image -->
+        <div class="hidden lg:block w-1/2 relative">
+            <img src="https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=2000&auto=format&fit=crop"
+                class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/30"></div>
+            <div class="absolute bottom-20 left-20 p-6 bg-black/80 backdrop-blur border-l-4 border-brand-red">
+                <h2 class="font-display text-4xl uppercase mb-2">Sri Lanka's <br>Finest streetwear</h2>
+                <p class="text-gray-300">Join the movement.</p>
+            </div>
+        </div>
+
+        <!-- Right Side: Form -->
+        <div class="w-full lg:w-1/2 flex items-center justify-center px-8 lg:px-24 bg-stone-950 relative">
+            <!-- Abstract background element -->
+            <div class="absolute top-0 right-0 w-64 h-64 bg-brand-red/10 rounded-full blur-[100px]"></div>
+
+            <div class="w-full max-w-md relative z-10 pt-20">
+                <h1 class="font-display text-5xl font-bold uppercase mb-2">Get in <span
+                        class="text-brand-red">Touch</span></h1>
+                <p class="text-gray-400 mb-10">Questions about your order or collaboration? Hit us up.</p>
+
+                <form class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-bold uppercase text-gray-500 mb-2">Name</label>
+                        <input type="text"
+                            class="w-full bg-black border border-stone-800 focus:border-brand-red text-white px-4 py-3 outline-none transition-colors"
+                            placeholder="YOUR NAME">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold uppercase text-gray-500 mb-2">Email</label>
+                        <input type="email"
+                            class="w-full bg-black border border-stone-800 focus:border-brand-red text-white px-4 py-3 outline-none transition-colors"
+                            placeholder="YOUR@EMAIL.COM">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold uppercase text-gray-500 mb-2">Message</label>
+                        <textarea rows="4"
+                            class="w-full bg-black border border-stone-800 focus:border-brand-red text-white px-4 py-3 outline-none transition-colors"
+                            placeholder="WHAT'S ON YOUR MIND?"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-brand-red text-white font-display font-bold uppercase py-4 hover:bg-white hover:text-black transition-all duration-300">
+                        Send Message
+                    </button>
+                </form>
+
+                <div class="mt-12 flex items-center gap-6 text-gray-500">
+                    <div class="flex items-center gap-2">
+                        <svg class="w-5 h-5 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                            </path>
+                        </svg>
+                        <span>hello@d-verse.lk</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <svg class="w-5 h-5 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                        <span>+94 77 123 4567</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D-VERSE | Define Your Universe</title>
+    <meta name="description" content="Premium Oversized T-Shirts. Streetwear fashion for the bold.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#FF0000',
+                            black: '#0a0a0a',
+                            white: '#FFFFFF',
+                            gray: '#1a1a1a'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        display: ['Oswald', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(50px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+        }
+        .glossy {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-outline {
+            -webkit-text-stroke: 1px white;
+            color: transparent;
+        }
+        .text-outline-red {
+            -webkit-text-stroke: 1px #FF0000;
+            color: transparent;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #000000;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FF0000;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-brand-black text-brand-white antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 glossy" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <!-- Logo Placeholder: User can replace src with their logo file -->
+                    <a href="index.html" class="flex items-center gap-2 group">
+                        <!-- If you have the logo file, uncomment this and add the path -->
+                        <!-- <img src="assets/logo.png" alt="D-VERSE" class="h-10 w-auto"> -->
+                        <span class="font-display font-bold text-3xl tracking-tighter text-brand-white group-hover:text-brand-red transition-colors">D-<span class="text-brand-red group-hover:text-brand-white transition-colors">VERSE</span></span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="font-display text-lg px-3 py-2 rounded-md hover:text-brand-red transition-colors relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-red hover:after:w-full after:transition-all duration-300">HOME</a>
+                        <a href="shop.html" class="font-display text-lg px-3 py-2 rounded-md hover:text-brand-red transition-colors relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-red hover:after:w-full after:transition-all duration-300">SHOP</a>
+                        <a href="about.html" class="font-display text-lg px-3 py-2 rounded-md hover:text-brand-red transition-colors relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-red hover:after:w-full after:transition-all duration-300">ABOUT</a>
+                        <a href="contact.html" class="font-display text-lg px-3 py-2 rounded-md hover:text-brand-red transition-colors relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-red hover:after:w-full after:transition-all duration-300">CONTACT</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                     <button class="p-2 rounded-full hover:bg-white/10 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </button>
+                    <button class="p-2 rounded-full hover:bg-white/10 transition-colors relative">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                        </svg>
+                        <span class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-white transform translate-x-1/4 -translate-y-1/4 bg-brand-red rounded-full">0</span>
+                    </button>
+                    <div class="-mr-2 flex md:hidden">
+                        <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-white" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                            <span class="sr-only">Open main menu</span>
+                            <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-black/95 backdrop-blur-lg" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="index.html" class="text-white hover:text-brand-red block px-3 py-2 rounded-md text-2xl font-display font-medium">HOME</a>
+                <a href="shop.html" class="text-white hover:text-brand-red block px-3 py-2 rounded-md text-2xl font-display font-medium">SHOP</a>
+                <a href="about.html" class="text-white hover:text-brand-red block px-3 py-2 rounded-md text-2xl font-display font-medium">ABOUT</a>
+                <a href="contact.html" class="text-white hover:text-brand-red block px-3 py-2 rounded-md text-2xl font-display font-medium">CONTACT</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?q=80&w=2000&auto=format&fit=crop" alt="Streetwear Background" class="w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <p class="text-brand-red tracking-[0.3em] font-bold text-lg mb-4 animate-fade-in">EST. 2026</p>
+            <h1 class="font-display text-7xl md:text-9xl font-bold uppercase tracking-tighter mb-6 animate-slide-up">
+                <span class="block">Define</span>
+                <span class="text-outline-red">Your</span>
+                <span class="block text-brand-red">Universe</span>
+            </h1>
+            <p class="font-light text-gray-300 text-xl md:max-w-2xl mx-auto mb-10 animate-fade-in animation-delay-500">
+                Premium oversized tees crafted for the streets. Step into the D-VERSE.
+            </p>
+            <div class="flex flex-col md:flex-row gap-6 justify-center animate-slide-up animation-delay-700">
+                <a href="shop.html" class="group relative px-8 py-4 bg-brand-red text-white font-display font-bold uppercase tracking-wider overflow-hidden">
+                    <span class="relative z-10 group-hover:text-black transition-colors duration-300">Shop Collection</span>
+                    <div class="absolute inset-0 bg-white transform -translate-x-full skew-x-12 group-hover:translate-x-0 transition-transform duration-300 origin-left"></div>
+                </a>
+                <a href="#featured" class="px-8 py-4 border border-white text-white font-display font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-colors duration-300">
+                    Explore
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Collection -->
+    <section id="featured" class="py-20 bg-brand-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-6xl font-display font-bold uppercase mb-4">New <span class="text-brand-red">Arrivals</span></h2>
+                <div class="w-24 h-1 bg-brand-red mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Product Card 1 -->
+                <div class="group relative cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden bg-brand-gray relative">
+                        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=800&auto=format&fit=crop" alt="Black Oversized Tee" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300"></div>
+                        <div class="absolute bottom-0 left-0 w-full p-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300 bg-gradient-to-t from-black to-transparent">
+                            <button class="w-full bg-white text-black font-bold py-3 uppercase tracking-wider hover:bg-brand-red hover:text-white transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-xl font-display font-bold uppercase">Shadow Verse Tee</h3>
+                        <p class="text-gray-400 text-sm mt-1">Oversized Fit • Heavyweight Cotton</p>
+                        <p class="text-brand-red font-bold mt-2 text-lg">LKR 4,500</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="group relative cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden bg-brand-gray relative">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=800&auto=format&fit=crop" alt="Red Graphic Tee" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                         <div class="absolute top-4 right-4 bg-brand-red text-white text-xs font-bold px-2 py-1 uppercase">Best Seller</div>
+                         <div class="absolute bottom-0 left-0 w-full p-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300 bg-gradient-to-t from-black to-transparent">
+                            <button class="w-full bg-white text-black font-bold py-3 uppercase tracking-wider hover:bg-brand-red hover:text-white transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-xl font-display font-bold uppercase">Crimson Reality</h3>
+                        <p class="text-gray-400 text-sm mt-1">Oversized Fit • Graphic Print</p>
+                        <p class="text-brand-red font-bold mt-2 text-lg">LKR 4,800</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="group relative cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden bg-brand-gray relative">
+                        <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?q=80&w=800&auto=format&fit=crop" alt="White Urban Tee" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute bottom-0 left-0 w-full p-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300 bg-gradient-to-t from-black to-transparent">
+                            <button class="w-full bg-white text-black font-bold py-3 uppercase tracking-wider hover:bg-brand-red hover:text-white transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-xl font-display font-bold uppercase">Null Void White</h3>
+                        <p class="text-gray-400 text-sm mt-1">Boxy Fit • Premium Blend</p>
+                        <p class="text-brand-red font-bold mt-2 text-lg">LKR 4,200</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-16">
+                 <a href="shop.html" class="inline-block px-10 py-4 border-2 border-brand-red text-brand-red hover:bg-brand-red hover:text-white font-display font-bold uppercase tracking-wider transition-all duration-300">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Text -->
+    <div class="bg-brand-red text-white overflow-hidden py-4 rotate-1 scale-105 transform origin-left">
+        <div class="whitespace-nowrap animate-[marquee_10s_linear_infinite] font-display font-bold text-4xl uppercase flex items-center gap-8">
+            <span>D-VERSE</span>
+            <span class="text-black">♦</span>
+            <span>Oversized</span>
+            <span class="text-black">♦</span>
+            <span>Streetwear</span>
+            <span class="text-black">♦</span>
+            <span>Define Your Universe</span>
+            <span class="text-black">♦</span>
+            <span>D-VERSE</span>
+            <span class="text-black">♦</span>
+            <span>Oversized</span>
+            <span class="text-black">♦</span>
+            <span>Streetwear</span>
+            <span class="text-black">♦</span>
+            <span>Define Your Universe</span>
+        </div>
+    </div>
+    <style>
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+    </style>
+
+    <!-- About Teaser -->
+    <section class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20">
+             <img src="https://images.unsplash.com/photo-1617387346887-432d8479352e?q=80&w=2000&auto=format&fit=crop" class="w-full h-full object-cover grayscale">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                 <h2 class="text-5xl md:text-7xl font-display font-bold uppercase leading-none mb-6">
+                    Wear The <br><span class="text-brand-red">Attitude</span>
+                </h2>
+                <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                    D-VERSE isn't just a clothing brand; it's a movement. Born from the streets and designed for those who dare to stand out. Our oversized fits are engineered for comfort without compromising on the aggressive, urban aesthetic you crave.
+                </p>
+                <a href="about.html" class="text-brand-red font-bold uppercase tracking-wider underline hover:text-white transition-colors">Read Our Story</a>
+            </div>
+            <div class="relative">
+                <div class="border-2 border-brand-red p-4 absolute -top-4 -left-4 w-full h-full z-0"></div>
+                <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=1000&auto=format&fit=crop" alt="Brand Lifestyle" class="relative z-10 w-full h-[500px] object-cover grayscale hover:grayscale-0 transition-all duration-500">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-950 border-t border-stone-900 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                     <span class="font-display font-bold text-3xl tracking-tighter text-white">D-<span class="text-brand-red">VERSE</span></span>
+                     <p class="text-gray-500 mt-4 text-sm">
+                        Redefining streetwear in Sri Lanka. Premium quality, oversized fits, limited editions.
+                     </p>
+                </div>
+                <div>
+                    <h4 class="font-display font-bold uppercase text-white mb-6 tracking-wider">Shop</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-brand-red transition-colors">New Arrivals</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition-colors">Best Sellers</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition-colors">Accessories</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition-colors">Sale</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-display font-bold uppercase text-white mb-6 tracking-wider">Help</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-brand-red transition-colors">Shipping & Returns</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition-colors">Size Guide</a></li>
+                        <li><a href="#" class="hover:text-brand-red transition-colors">Track Order</a></li>
+                        <li><a href="contact.html" class="hover:text-brand-red transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-display font-bold uppercase text-white mb-6 tracking-wider">Stay in the Loop</h4>
+                    <p class="text-gray-500 text-sm mb-4">Subscribe for exclusive drops and offers.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Enter your email" class="bg-stone-900 text-white px-4 py-3 w-full outline-none focus:ring-1 focus:ring-brand-red">
+                        <button class="bg-brand-red text-white px-4 font-bold uppercase hover:bg-red-700 transition-colors">→</button>
+                    </form>
+                    <div class="flex gap-4 mt-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">IG</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">FB</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">TK</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-stone-900 pt-8 text-center text-xs text-gray-600 uppercase tracking-widest">
+                &copy; 2026 D-VERSE. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-black/95', 'shadow-lg');
+            } else {
+                navbar.classList.remove('bg-black/95', 'shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
